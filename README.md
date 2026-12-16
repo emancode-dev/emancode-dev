@@ -51,14 +51,11 @@ reach_me: "emanamirniazi@gmail.com"
 
 ---
 
-### `> ls ./skills --breakdown`
+### `> ls ./skills --orbs`
 
-| Category | Tools &amp; Technologies |
-| :--- | :--- |
-| **UI/UX &amp; Design** | ![Figma](https://img.shields.io/badge/Figma-0d1117?style=flat-square&logo=figma&logoColor=ff42c8) ![Behance](https://img.shields.io/badge/Behance-0d1117?style=flat-square&logo=behance&logoColor=38bdf8) ![CSS3 3D](https://img.shields.io/badge/CSS3_3D_%26_Animations-0d1117?style=flat-square&logo=css3&logoColor=a855f7) ![Responsive UI](https://img.shields.io/badge/Responsive_UI%2FUX-0d1117?style=flat-square&logo=framer&logoColor=f9a8d4) |
-| **Frontend &amp; JS** | ![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=flat-square&logo=css3&logoColor=1572B6) ![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178C6) ![Vite](https://img.shields.io/badge/Vite-0d1117?style=flat-square&logo=vite&logoColor=646CFF) |
-| **Backend &amp; Data** | ![PHP](https://img.shields.io/badge/PHP-0d1117?style=flat-square&logo=php&logoColor=777BB4) ![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=339933) ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB) ![MySQL](https://img.shields.io/badge/MySQL-0d1117?style=flat-square&logo=mysql&logoColor=4479A1) ![C++](https://img.shields.io/badge/C%2B%2B-0d1117?style=flat-square&logo=cplusplus&logoColor=00599C) |
-| **AI &amp; DevTools** | ![Ollama](https://img.shields.io/badge/Ollama_%2F_Qwen2.5-0d1117?style=flat-square&logo=openai&logoColor=34d399) ![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=flat-square&logo=vercel&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-0d1117?style=flat-square&logo=visualstudiocode&logoColor=38bdf8) |
+<p align="center">
+  <img alt="Floating 3D Crystalized Tech Stack Orbs" src="./skills-orbs.svg" width="100%" />
+</p>
 
 ---
 
