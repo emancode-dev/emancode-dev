@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="292" viewBox="0 0 580 292" role="img" aria-label="Fluxxtoberfest-2k26">
+  <defs>
+    <linearGradient id="metalFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3c4048"/>
+      <stop offset="16%" stop-color="#272a31"/>
+      <stop offset="68%" stop-color="#1a1c22"/>
+      <stop offset="100%" stop-color="#121418"/>
+    </linearGradient>
+    <linearGradient id="metalBorder" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8b919d"/>
+      <stop offset="40%" stop-color="#454a54"/>
+      <stop offset="100%" stop-color="#242830"/>
+    </linearGradient>
+    <linearGradient id="metalSheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="meshDots" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.7" fill="#ffffff" opacity="0.09"/>
+    </pattern>
+
+    <radialGradient id="pGlow" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#090b10" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="1" y="1" width="578" height="290" rx="14" fill="url(#metalFill)" stroke="url(#metalBorder)" stroke-width="1.5"/><rect x="2" y="2" width="576" height="288" rx="13" fill="url(#meshDots)"/><rect x="3" y="2.5" width="574" height="26.0" rx="12" fill="url(#metalSheen)"/>
+
+  <!-- Top Visual Preview Banner -->
+  <rect x="16" y="16" width="548" height="100" rx="10" fill="#090b10" stroke="#2f3440" stroke-width="1"/>
+  <rect x="16" y="16" width="548" height="100" rx="10" fill="url(#pGlow)"/>
+  <rect x="26" y="25" width="96" height="20" rx="5" fill="#151822" stroke="#c084fc" stroke-width="0.9"/>
+  <text x="74" y="39" text-anchor="middle" fill="#c084fc" font-family="'Cascadia Code', Consolas, monospace" font-size="10" font-weight="700">PROJECT / 06</text>
+  <line x1="150" y1="64" x2="430" y2="64" stroke="#c084fc" stroke-width="2" opacity="0.7"/><circle cx="190" cy="64" r="8" fill="#c084fc"/><circle cx="290" cy="64" r="10" fill="#38bdf8"/><circle cx="390" cy="64" r="8" fill="#34d399"/><path d="M 290,64 C 315,64 325,40 355,40 L 410,40" fill="none" stroke="#ff5cff" stroke-width="1.8"/><circle cx="410" cy="40" r="6" fill="#ff5cff"/>
+
+  <!-- Title & Description -->
+  <text x="26" y="146" fill="#f8fafc" font-family="'Segoe UI', Arial, sans-serif" font-size="21" font-weight="800">Fluxxtoberfest-2k26</text>
+  <text x="26" y="166" fill="#c084fc" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">OPEN SOURCE · ZEPPELINE &amp; HACKTOBERFEST</text>
+  <text x="26" y="189" fill="#cbd5e1" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5">Open-source Hacktoberfest contributions and team</text>
+  <text x="26" y="206" fill="#9ca3af" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5">engineering initiatives led with Zeppeline.</text>
+
+  <!-- Tech Tags -->
+  <rect x="26" y="220" width="100" height="22" rx="6" fill="#14171f" stroke="#3c4250" stroke-width="1"/><text x="76.0" y="235" text-anchor="middle" fill="#cbd5e1" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700">TYPESCRIPT</text><rect x="134" y="220" width="58" height="22" rx="6" fill="#14171f" stroke="#3c4250" stroke-width="1"/><text x="163.0" y="235" text-anchor="middle" fill="#cbd5e1" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700">OSS</text><rect x="200" y="220" width="92" height="22" rx="6" fill="#14171f" stroke="#3c4250" stroke-width="1"/><text x="246.0" y="235" text-anchor="middle" fill="#cbd5e1" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700">ZEPPELINE</text>
+
+  <!-- Tactile Metallic Action Pill -->
+  <rect x="26" y="252" width="154" height="28" rx="7" fill="url(#metalFill)" stroke="#c084fc" stroke-width="1.1"/>
+  <rect x="27" y="253" width="152" height="26" rx="6" fill="url(#meshDots)"/>
+  <text x="103" y="270" text-anchor="middle" fill="#f8fafc" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700">View repository ↗</text>
+  <text x="554" y="270" text-anchor="end" fill="#64748b" font-family="'Cascadia Code', Consolas, monospace" font-size="11">&lt;/&gt;  ↗</text>
+</svg>

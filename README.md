@@ -61,49 +61,61 @@ reach_me: "emanamirniazi@gmail.com"
 
 ### `> cat ./projects --featured`
 
+<p align="center">
+  <img alt="Featured Projects Terminal Table" src="./projects-terminal.svg" width="100%" />
+</p>
+
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/emancode-dev/Safe-Ai">Safe-Ai</a> <code>Python · AI</code></h3>
-      <p>Local-first AI privacy scanner that detects sensitive info in documents, logs, and code using <b>Qwen2.5-1.5B-Instruct</b> via <b>Ollama</b> with selective redaction.</p>
-      <a href="https://github.com/emancode-dev/Safe-Ai"><img src="https://img.shields.io/badge/Repo-Safe--Ai-34d399?style=flat-square&logo=github&labelColor=0d1117" alt="Safe-Ai Repo" /></a>
+    <td width="50%" align="center">
+      <a href="https://github.com/emancode-dev/Safe-Ai">
+        <img src="./projects/card-safe-ai.svg" alt="Safe-Ai — Local-first AI privacy scanner" width="100%" />
+      </a>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/emancode-dev/NOIRE_ATELIER">NOIRE_ATELIER</a> <code>UI/UX · Storefront</code></h3>
-      <p>Luxury fashion ecommerce storefront featuring cinematic editorials, responsive product showcases, and high-fashion interactive UI.</p>
-      <a href="https://noire-atelier-three.vercel.app"><img src="https://img.shields.io/badge/Live-Vercel-ff42c8?style=flat-square&logo=vercel&labelColor=0d1117" alt="NOIRE_ATELIER Live" /></a>
-      <a href="https://github.com/emancode-dev/NOIRE_ATELIER"><img src="https://img.shields.io/badge/Code-GitHub-38bdf8?style=flat-square&logo=github&labelColor=0d1117" alt="NOIRE_ATELIER Repo" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/emancode-dev/ECLIPSE-VOID">ECLIPSE-VOID</a> <code>Pure CSS · 3D</code></h3>
-      <p>Pure-CSS cosmic gaming portal with 3D animations, neon glows, and scroll-triggered effects—built with zero JavaScript.</p>
-      <a href="https://eclipse-void.vercel.app"><img src="https://img.shields.io/badge/Live-Vercel-ff42c8?style=flat-square&logo=vercel&labelColor=0d1117" alt="ECLIPSE-VOID Live" /></a>
-      <a href="https://github.com/emancode-dev/ECLIPSE-VOID"><img src="https://img.shields.io/badge/Code-GitHub-38bdf8?style=flat-square&logo=github&labelColor=0d1117" alt="ECLIPSE-VOID Repo" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/emancode-dev/TRON-ARES">TRON-ARES</a> <code>Vite · JavaScript</code></h3>
-      <p>Cinematic TRON: ARES-inspired landing page built with Vite, vanilla JavaScript, and glowing neon grid aesthetics.</p>
-      <a href="https://tron-ares.vercel.app"><img src="https://img.shields.io/badge/Live-Vercel-ff42c8?style=flat-square&logo=vercel&labelColor=0d1117" alt="TRON-ARES Live" /></a>
-      <a href="https://github.com/emancode-dev/TRON-ARES"><img src="https://img.shields.io/badge/Code-GitHub-38bdf8?style=flat-square&logo=github&labelColor=0d1117" alt="TRON-ARES Repo" /></a>
+    <td width="50%" align="center">
+      <a href="https://github.com/emancode-dev/NOIRE_ATELIER">
+        <img src="./projects/card-noire.svg" alt="NOIRE_ATELIER — Luxury fashion storefront" width="100%" />
+      </a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/emancode-dev/cyberpunk-portfolio">cyberpunk-portfolio</a> <code>HTML · CSS · JS</code></h3>
-      <p>Modular cyberpunk-themed portfolio featuring interactive animations, responsive layout, and a tech-forward aesthetic.</p>
-      <a href="https://cyberpunk-portfolio-murex.vercel.app"><img src="https://img.shields.io/badge/Live-Vercel-ff42c8?style=flat-square&logo=vercel&labelColor=0d1117" alt="cyberpunk-portfolio Live" /></a>
-      <a href="https://github.com/emancode-dev/cyberpunk-portfolio"><img src="https://img.shields.io/badge/Code-GitHub-38bdf8?style=flat-square&logo=github&labelColor=0d1117" alt="cyberpunk-portfolio Repo" /></a>
+    <td width="50%" align="center">
+      <a href="https://github.com/emancode-dev/ECLIPSE-VOID">
+        <img src="./projects/card-eclipse.svg" alt="ECLIPSE-VOID — Pure-CSS 3D cosmic portal" width="100%" />
+      </a>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/emancode-dev/Fluxxtoberfest-2k26">Fluxxtoberfest-2k26</a> &amp; <a href="https://github.com/emancode-dev/zeppelin-student-builders-team-2026">Zeppeline</a> <code>OSS</code></h3>
-      <p>Open-source Hacktoberfest contributions and team engineering initiatives led with <b>Zeppeline</b> &amp; <b>AI-Cyber-Tracker</b>.</p>
-      <a href="https://github.com/emancode-dev/Fluxxtoberfest-2k26"><img src="https://img.shields.io/badge/OSS-Fluxxtoberfest--2k26-a855f7?style=flat-square&logo=github&labelColor=0d1117" alt="Fluxxtoberfest-2k26" /></a>
-      <a href="https://github.com/emancode-dev/AI-Cyber-Tracker"><img src="https://img.shields.io/badge/JS-AI--Cyber--Tracker-38bdf8?style=flat-square&logo=github&labelColor=0d1117" alt="AI-Cyber-Tracker" /></a>
+    <td width="50%" align="center">
+      <a href="https://github.com/emancode-dev/TRON-ARES">
+        <img src="./projects/card-tron.svg" alt="TRON-ARES — Cinematic Vite landing page" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/emancode-dev/cyberpunk-portfolio">
+        <img src="./projects/card-cyber.svg" alt="cyberpunk-portfolio — Interactive portfolio" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/emancode-dev/Fluxxtoberfest-2k26">
+        <img src="./projects/card-oss.svg" alt="Fluxxtoberfest-2k26 & Zeppeline OSS" width="100%" />
+      </a>
     </td>
   </tr>
 </table>
+
+<details>
+  <summary><code>&gt; open ./live_demos</code> — Direct Vercel live previews &amp; technical highlights</summary>
+  <br />
+
+- **NOIRE_ATELIER**: [Live Demo ↗](https://noire-atelier-three.vercel.app) · [Repository](https://github.com/emancode-dev/NOIRE_ATELIER) — Luxury fashion ecommerce storefront with editorial layouts.
+- **ECLIPSE-VOID**: [Live Demo ↗](https://eclipse-void.vercel.app) · [Repository](https://github.com/emancode-dev/ECLIPSE-VOID) — Pure-CSS 3D cosmic gaming portal with zero JavaScript.
+- **TRON-ARES**: [Live Demo ↗](https://tron-ares.vercel.app) · [Repository](https://github.com/emancode-dev/TRON-ARES) — Vite + vanilla JS cinematic neon grid landing page.
+- **cyberpunk-portfolio**: [Live Demo ↗](https://cyberpunk-portfolio-murex.vercel.app) · [Repository](https://github.com/emancode-dev/cyberpunk-portfolio) — Modular interactive cyberpunk developer portfolio.
+- **Safe-Ai**: [Repository](https://github.com/emancode-dev/Safe-Ai) — Local-first AI privacy scanner powered by `Qwen2.5-1.5B-Instruct` via Ollama.
+- **AI-Cyber-Tracker** &amp; **Zeppeline**: [AI-Cyber-Tracker](https://github.com/emancode-dev/AI-Cyber-Tracker) · [zeppelin-student-builders-team-2026](https://github.com/emancode-dev/zeppelin-student-builders-team-2026).
+
+</details>
 
 ---
 
