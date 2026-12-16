@@ -7,15 +7,11 @@
       <stop offset="50%" stop-color="#0d111a"/>
       <stop offset="100%" stop-color="#130d1f"/>
     </linearGradient>
-    <radialGradient id="pinkAura" cx="22%" cy="48%" r="42%">
-      <stop offset="0%" stop-color="#ff42c8" stop-opacity="0.24"/>
-      <stop offset="60%" stop-color="#812bce" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#080a10" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="cyanAura" cx="76%" cy="32%" r="45%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#080a10" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="unifiedBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0b0811"/>
+      <stop offset="35%" stop-color="#08090d"/>
+      <stop offset="100%" stop-color="#06070a"/>
+    </linearGradient>
     <linearGradient id="glassCard" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#131928" stop-opacity="0.88"/>
       <stop offset="100%" stop-color="#0b0f19" stop-opacity="0.92"/>
@@ -90,10 +86,8 @@
     <style>.m1{fill:#ff5cff} .m2{fill:#e23cf0} .p1{fill:#b040ec} .v1{fill:#4a3ad6} .v2{fill:#3428a6} .v3{fill:#231c74} .b1{fill:#2a1650} .b2{fill:#1c1238} .rain{fill:#e04cf0} .bin text{white-space:pre;transition:transform 0.18s ease,filter 0.18s ease} .bin text:hover{transform:translateY(-5px);filter:brightness(1.45)} .vec-overlay{opacity:0;transition:opacity 0.25s ease} .vec-title:hover .vec-overlay{opacity:0.88}</style>
   </defs>
 
-  <!-- Base Dark Background (blends seamlessly into GitHub #0d1117, no outer box) -->
-  <rect width="1200" height="620" fill="#0d1117"/>
-  <rect width="1200" height="620" fill="url(#pinkAura)"/>
-  <rect width="1200" height="620" fill="url(#cyanAura)"/>
+  <!-- Unified Dark Horizontal Background (deep obsidian black with subtle plum depth, no cyan/pink split) -->
+  <rect width="1200" height="620" fill="url(#unifiedBg)"/>
 
   <!-- Subtle Pixel Stars -->
   <g fill="#e2e8f0" opacity="0.45">
@@ -227,12 +221,12 @@
     <text x="648" y="70" fill="#9ca3af" font-family="'Cascadia Code', Consolas, monospace" font-size="12">eman@zeppeline:~/profile — pixel-shell</text>
     <line x1="566" y1="84" x2="1184" y2="84" stroke="#363a42" stroke-width="1"/>
 
-    <!-- VECTOR-style Large Title: EMANCODE-DEV (angle coordinate overlay appears only on hover) -->
-    <g class="vec-title">
-      <rect x="584" y="94" width="560" height="72" fill="transparent"/>
-      <text x="588" y="150" fill="url(#vecLit)" stroke="#94a3b8" stroke-width="0.6" stroke-opacity="0.35" font-family="'Segoe UI', Arial, sans-serif" font-size="50" font-weight="900" letter-spacing="2">EMANCODE-DEV</text>
-      <!-- Hover-only VECTOR angle triangle + coordinate boxes -->
-      <g class="vec-overlay" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" fill="#cbd5e1">
+    <!-- VECTOR-style Large Title: EMANCODE-DEV with automatic sweeping spotlight & angle coordinate boxes -->
+    <g>
+      <text x="588" y="150" fill="#111318" stroke="#64748b" stroke-width="0.9" stroke-dasharray="1.5 2.5" font-family="'Segoe UI', Arial, sans-serif" font-size="50" font-weight="900" letter-spacing="2">EMANCODE-DEV</text>
+      <text x="588" y="150" fill="url(#vecLit)" mask="url(#vecSpotMask)" font-family="'Segoe UI', Arial, sans-serif" font-size="50" font-weight="900" letter-spacing="2">EMANCODE-DEV</text>
+      <g opacity="0.78" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" fill="#cbd5e1">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 210,0; 0,0" dur="5.6s" repeatCount="indefinite"/>
         <rect x="650" y="96" width="54" height="44" fill="none" stroke="#94a3b8" stroke-width="0.9" opacity="0.75"/>
         <text x="653" y="106">46, 57</text>
         <rect x="762" y="128" width="54" height="40" fill="none" stroke="#94a3b8" stroke-width="0.9" opacity="0.75"/>
