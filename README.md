@@ -51,10 +51,10 @@ reach_me: "emanamirniazi@gmail.com"
 
 ---
 
-### `> ls ./skills --orbs`
+### `> ls ./skills --keycaps`
 
 <p align="center">
-  <img alt="Floating 3D Crystalized Tech Stack Orbs" src="./skills-orbs.svg" width="100%" />
+  <img alt="3D Glossy Mechanical Keycap Tech Stack" src="./skills-orbs.svg" width="100%" />
 </p>
 
 ---
