@@ -5,21 +5,15 @@
 </p>
 
 <p align="center">
-  <a href="mailto:emanamirniazi@gmail.com">
-    <img src="https://img.shields.io/badge/Email-emanamirniazi%40gmail.com-ff42c8?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email Eman Amir Niazi" />
-  </a>
-  <a href="https://www.linkedin.com/in/eman-amir-niazi-880083379">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" />
-  </a>
-  <a href="https://www.behance.net/Eman_Niazi">
-    <img src="https://img.shields.io/badge/Behance-UI%2FUX_Portfolio-1769FF?style=for-the-badge&logo=behance&logoColor=white&labelColor=0d1117" alt="Behance" />
-  </a>
-  <a href="https://www.holopin.io/@emancodedev#badges">
-    <img src="https://img.shields.io/badge/Holopin-Hacktoberfest_Badges-a855f7?style=for-the-badge&logo=hacktoberfest&logoColor=white&labelColor=0d1117" alt="Holopin Badges" />
-  </a>
-  <a href="https://github.com/emancode-dev">
-    <img src="https://img.shields.io/badge/GitHub-emancode--dev-38bdf8?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="GitHub" />
-  </a>
+  <a href="mailto:emanamirniazi@gmail.com"><img src="./buttons/btn-email.svg" alt="Email Eman Amir Niazi" height="40" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/eman-amir-niazi-880083379"><img src="./buttons/btn-linkedin.svg" alt="LinkedIn" height="40" /></a>
+  &nbsp;
+  <a href="https://www.behance.net/Eman_Niazi"><img src="./buttons/btn-behance.svg" alt="Behance" height="40" /></a>
+  &nbsp;
+  <a href="https://www.holopin.io/@emancodedev#badges"><img src="./buttons/btn-holopin.svg" alt="Holopin Badges" height="40" /></a>
+  &nbsp;
+  <a href="https://github.com/emancode-dev"><img src="./buttons/btn-github.svg" alt="GitHub" height="40" /></a>
 </p>
 
 <p align="center">
