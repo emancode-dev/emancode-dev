@@ -59,19 +59,23 @@ reach_me: "emanamirniazi@gmail.com"
 
 ---
 
-### `> cat ./projects --featured`
+### `> cat ./projects --crystal-pixel`
 
-> A curated list of my **Open-Source**, **Hackathon** (including **NSCON**, **Hacktoberfest**, and **Zeppeline** builds), **AI**, and **UI/UX** projects—with live deployments where available.
+<p align="center">
+  <img src="./projects-crystal.svg" alt="Crystal Pixel Featured Projects Header" width="100%" />
+</p>
 
-- [**Safe-Ai**](https://github.com/emancode-dev/Safe-Ai) — *Hackathon / Local AI Build*: Local-first AI privacy scanner that detects sensitive information in documents, logs, and code using `Qwen2.5-1.5B-Instruct` via Ollama with selective redaction.
-- [**AI-Cyber-Tracker**](https://github.com/emancode-dev/AI-Cyber-Tracker) — *Open-Source / AI Security*: Trust-focused cyber-tracking system featuring backend-only assessment writes, sanitized evidence provenance, scanner correlation, and finding lifecycle history.
-- [**NOIRE_ATELIER**](https://github.com/emancode-dev/NOIRE_ATELIER) · [Live Demo ↗](https://noire-atelier-three.vercel.app) — Luxury fashion ecommerce storefront featuring cinematic editorials, responsive product showcases, and high-fashion interactive UI.
-- [**ECLIPSE-VOID**](https://github.com/emancode-dev/ECLIPSE-VOID) · [Live Demo ↗](https://eclipse-void.vercel.app) — Pure-CSS cosmic gaming portal with 3D animations, neon glows, and scroll-triggered effects built with zero JavaScript.
-- [**TRON-ARES**](https://github.com/emancode-dev/TRON-ARES) · [Live Demo ↗](https://tron-ares.vercel.app) — Cinematic TRON: ARES-inspired landing page built with Vite, vanilla JavaScript, and glowing neon grid aesthetics.
-- [**cyberpunk-portfolio**](https://github.com/emancode-dev/cyberpunk-portfolio) · [Live Demo ↗](https://cyberpunk-portfolio-murex.vercel.app) — Modular cyberpunk-themed developer portfolio with interactive animations, responsive design, and production-ready structure.
-- [**Grocery-Store-FreshNest**](https://github.com/emancode-dev/Grocery-Store-FreshNest) · [Live Demo ↗](https://grocery-store-fresh-nest.vercel.app) — Full online grocery ecommerce platform with product listings, shopping cart, user accounts, login/registration, and order history.
-- [**Fluxxtoberfest-2k26**](https://github.com/emancode-dev/Fluxxtoberfest-2k26) &amp; [**Hacktoberfest-2025**](https://github.com/emancode-dev/Hacktoberfest-2025) · [Live Demo ↗](https://rakesh-dev-07.github.io/Hacktoberfest-2025/) — Open-source Hacktoberfest frontend contributions built with TypeScript, HTML, CSS, and JavaScript.
-- [**zeppelin-student-builders-team-2026**](https://github.com/emancode-dev/zeppelin-student-builders-team-2026) — *Open-Source &amp; Hackathon Leadership*: Student builders initiative, **NSCON** hackathon collaborations, and community engineering led with **Zeppeline**.
+> A curated crystal-pixel list of my **Open-Source**, **Hackathon** (including **NSCON**, **Hacktoberfest**, and **Zeppeline** builds), **AI**, and **UI/UX** projects—with live deployments where available.
+
+- ◈ [**Safe-Ai**](https://github.com/emancode-dev/Safe-Ai) `HACKATHON · LOCAL AI` — Local-first AI privacy scanner that detects sensitive information in documents, logs, and code using `Qwen2.5-1.5B-Instruct` via Ollama with selective redaction.
+- ◈ [**AI-Cyber-Tracker**](https://github.com/emancode-dev/AI-Cyber-Tracker) `OSS · AI SECURITY` — Trust-focused cyber-tracking system featuring backend-only assessment writes, sanitized evidence provenance, scanner correlation, and finding lifecycle history.
+- ◈ [**NOIRE_ATELIER**](https://github.com/emancode-dev/NOIRE_ATELIER) · [**Live Demo ↗**](https://noire-atelier-three.vercel.app) `UI/UX · STOREFRONT` — Luxury fashion ecommerce storefront featuring cinematic editorials, responsive product showcases, and high-fashion interactive UI.
+- ◈ [**ECLIPSE-VOID**](https://github.com/emancode-dev/ECLIPSE-VOID) · [**Live Demo ↗**](https://eclipse-void.vercel.app) `PURE CSS · 3D` — Pure-CSS cosmic gaming portal with 3D animations, neon glows, and scroll-triggered effects built with zero JavaScript.
+- ◈ [**TRON-ARES**](https://github.com/emancode-dev/TRON-ARES) · [**Live Demo ↗**](https://tron-ares.vercel.app) `VITE · JS` — Cinematic TRON: ARES-inspired landing page built with Vite, vanilla JavaScript, and glowing neon grid aesthetics.
+- ◈ [**cyberpunk-portfolio**](https://github.com/emancode-dev/cyberpunk-portfolio) · [**Live Demo ↗**](https://cyberpunk-portfolio-murex.vercel.app) `FRONTEND · MOTION` — Modular cyberpunk-themed developer portfolio with interactive animations, responsive design, and production-ready structure.
+- ◈ [**Grocery-Store-FreshNest**](https://github.com/emancode-dev/Grocery-Store-FreshNest) · [**Live Demo ↗**](https://grocery-store-fresh-nest.vercel.app) `FULL ECOMMERCE` — Complete online grocery store platform with product listings, shopping cart, user accounts, login/registration, and order history.
+- ◈ [**Fluxxtoberfest-2k26**](https://github.com/emancode-dev/Fluxxtoberfest-2k26) &amp; [**Hacktoberfest-2025**](https://github.com/emancode-dev/Hacktoberfest-2025) · [**Live Demo ↗**](https://rakesh-dev-07.github.io/Hacktoberfest-2025/) `HACKTOBERFEST · OSS` — Open-source Hacktoberfest frontend contributions built with TypeScript, HTML, CSS, and JavaScript.
+- ◈ [**zeppelin-student-builders-team-2026**](https://github.com/emancode-dev/zeppelin-student-builders-team-2026) `NSCON · ZEPPELINE · OSS` — Open-source student builders initiative, **NSCON** hackathon collaborations, and community engineering led with **Zeppeline**.
 
 ---
 
