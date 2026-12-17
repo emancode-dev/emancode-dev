@@ -29,5 +29,5 @@
   <rect x="27.0" y="22" width="186" height="44" rx="9" fill="url(#metalFill)" stroke="url(#metalBorder)" stroke-width="1.5"/>
   <rect x="28.0" y="23" width="184" height="42" rx="8" fill="url(#meshDots)"/>
   <rect x="29.0" y="23.5" width="182" height="15" rx="7" fill="url(#metalSheen)"/>
-  <text x="120.0" y="49" text-anchor="middle" fill="#f3f4f6" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14.5" font-weight="600" letter-spacing="0.2">✓  Holopin</text>
+  <text x="120.0" y="49" text-anchor="middle" fill="#f3f4f6" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14.5" font-weight="600" letter-spacing="0.4">Holopin</text>
 </svg>
