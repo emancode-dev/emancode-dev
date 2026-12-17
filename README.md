@@ -51,10 +51,10 @@ reach_me: "emanamirniazi@gmail.com"
 
 ---
 
-### `> ls ./skills --keycaps`
+### `> ls ./skills --glass`
 
 <p align="center">
-  <img alt="3D Glossy Mechanical Keycap Tech Stack" src="./skills-orbs.svg" width="100%" />
+  <img alt="Glassified 3D Capsule Tech Stack Buttons" src="./skills-orbs.svg" width="100%" />
 </p>
 
 ---
