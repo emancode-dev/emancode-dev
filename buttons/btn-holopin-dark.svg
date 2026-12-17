@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="88" viewBox="0 0 240 88" role="img" aria-label="Holopin">
+  <defs>
+    <linearGradient id="metalFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3c4048"/>
+      <stop offset="16%" stop-color="#272a31"/>
+      <stop offset="68%" stop-color="#1a1c22"/>
+      <stop offset="100%" stop-color="#121418"/>
+    </linearGradient>
+    <linearGradient id="metalBorder" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8b919d"/>
+      <stop offset="40%" stop-color="#454a54"/>
+      <stop offset="100%" stop-color="#242830"/>
+    </linearGradient>
+    <linearGradient id="metalSheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="meshDots" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.7" fill="#ffffff" opacity="0.09"/>
+    </pattern>
+
+    <linearGradient id="btnBg_3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="88" fill="url(#btnBg_3)"/>
+  <text x="25" y="-16" fill="#d946ef" opacity="0.48" font-family="Consolas, monospace" font-size="9" font-weight="700"><tspan x="25" dy="10">1</tspan><tspan x="25" dy="10">0</tspan><tspan x="25" dy="10">1</tspan><animateTransform attributeName="transform" type="translate" from="0 0" to="0 120" dur="6.3s" begin="-0.0s" repeatCount="indefinite"/></text><text x="89" y="-16" fill="#d946ef" opacity="0.48" font-family="Consolas, monospace" font-size="9" font-weight="700"><tspan x="89" dy="10">1</tspan><tspan x="89" dy="10">0</tspan><tspan x="89" dy="10">1</tspan><animateTransform attributeName="transform" type="translate" from="0 0" to="0 120" dur="4.2s" begin="-0.9s" repeatCount="indefinite"/></text><text x="153" y="-16" fill="#d946ef" opacity="0.48" font-family="Consolas, monospace" font-size="9" font-weight="700"><tspan x="153" dy="10">1</tspan><tspan x="153" dy="10">0</tspan><tspan x="153" dy="10">1</tspan><animateTransform attributeName="transform" type="translate" from="0 0" to="0 120" dur="4.9s" begin="-1.8s" repeatCount="indefinite"/></text><text x="217" y="-16" fill="#d946ef" opacity="0.48" font-family="Consolas, monospace" font-size="9" font-weight="700"><tspan x="217" dy="10">1</tspan><tspan x="217" dy="10">0</tspan><tspan x="217" dy="10">1</tspan><animateTransform attributeName="transform" type="translate" from="0 0" to="0 120" dur="5.6s" begin="-2.7s" repeatCount="indefinite"/></text>
+  <rect x="27.0" y="22" width="186" height="44" rx="9" fill="url(#metalFill)" stroke="url(#metalBorder)" stroke-width="1.5"/>
+  <rect x="28.0" y="23" width="184" height="42" rx="8" fill="url(#meshDots)"/>
+  <rect x="29.0" y="23.5" width="182" height="15" rx="7" fill="url(#metalSheen)"/>
+  <text x="120.0" y="49" text-anchor="middle" fill="#f3f4f6" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14.5" font-weight="600" letter-spacing="0.4">Holopin</text>
+</svg>
