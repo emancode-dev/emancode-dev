@@ -59,22 +59,25 @@ reach_me: "emanamirniazi@gmail.com"
 
 ---
 
-### `> cat ./projects --crystal-pixel`
+### `> cat ./projects`
 
 <p align="center">
-  <img src="./projects-crystal.svg" alt="Crystal Pixel Featured Projects Header" width="100%" />
+  <img src="./projects-terminal.svg" alt="Alisa-style Cyber Typography Featured Projects Terminal" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/emancode-dev/Safe-Ai"><img src="./projects/row-safe-ai.svg" alt="Safe-Ai — Local AI Privacy Scanner" width="100%" /></a><br/>
-  <a href="https://github.com/emancode-dev/AI-Cyber-Tracker"><img src="./projects/row-cyber-tracker.svg" alt="AI-Cyber-Tracker — OSS AI Security" width="100%" /></a><br/>
-  <a href="https://github.com/emancode-dev/NOIRE_ATELIER"><img src="./projects/row-noire.svg" alt="NOIRE_ATELIER — Luxury Fashion Storefront" width="84.5%" /></a><a href="https://noire-atelier-three.vercel.app"><img src="./projects/btn-live.svg" alt="NOIRE_ATELIER Live Demo" width="14.5%" /></a><br/>
-  <a href="https://github.com/emancode-dev/ECLIPSE-VOID"><img src="./projects/row-eclipse.svg" alt="ECLIPSE-VOID — Pure CSS 3D Portal" width="84.5%" /></a><a href="https://eclipse-void.vercel.app"><img src="./projects/btn-live.svg" alt="ECLIPSE-VOID Live Demo" width="14.5%" /></a><br/>
-  <a href="https://github.com/emancode-dev/TRON-ARES"><img src="./projects/row-tron.svg" alt="TRON-ARES — Vite Cinematic Landing" width="84.5%" /></a><a href="https://tron-ares.vercel.app"><img src="./projects/btn-live.svg" alt="TRON-ARES Live Demo" width="14.5%" /></a><br/>
-  <a href="https://github.com/emancode-dev/cyberpunk-portfolio"><img src="./projects/row-cyber-port.svg" alt="cyberpunk-portfolio — Interactive Portfolio" width="84.5%" /></a><a href="https://cyberpunk-portfolio-murex.vercel.app"><img src="./projects/btn-live.svg" alt="cyberpunk-portfolio Live Demo" width="14.5%" /></a><br/>
-  <a href="https://github.com/emancode-dev/Grocery-Store-FreshNest"><img src="./projects/row-freshnest.svg" alt="Grocery-Store-FreshNest — Full Ecommerce" width="84.5%" /></a><a href="https://grocery-store-fresh-nest.vercel.app"><img src="./projects/btn-live.svg" alt="Grocery-Store-FreshNest Live Demo" width="14.5%" /></a><br/>
-  <a href="https://github.com/emancode-dev/Fluxxtoberfest-2k26"><img src="./projects/row-hacktober.svg" alt="Fluxxtoberfest-2k26 & Hacktoberfest-2025" width="84.5%" /></a><a href="https://rakesh-dev-07.github.io/Hacktoberfest-2025/"><img src="./projects/btn-live.svg" alt="Hacktoberfest Live Demo" width="14.5%" /></a><br/>
-  <a href="https://github.com/emancode-dev/zeppelin-student-builders-team-2026"><img src="./projects/row-zeppeline.svg" alt="Zeppeline & NSCON Hackathon Builds" width="100%" /></a>
+  <sub>
+    <b>Repos &amp; Live Demos:</b>
+    <a href="https://github.com/emancode-dev/Safe-Ai">Safe-Ai</a> ·
+    <a href="https://github.com/emancode-dev/AI-Cyber-Tracker">AI-Cyber-Tracker</a> ·
+    <a href="https://github.com/emancode-dev/NOIRE_ATELIER">NOIRE_ATELIER</a> (<a href="https://noire-atelier-three.vercel.app">Live ↗</a>) ·
+    <a href="https://github.com/emancode-dev/ECLIPSE-VOID">ECLIPSE-VOID</a> (<a href="https://eclipse-void.vercel.app">Live ↗</a>) ·
+    <a href="https://github.com/emancode-dev/TRON-ARES">TRON-ARES</a> (<a href="https://tron-ares.vercel.app">Live ↗</a>) ·
+    <a href="https://github.com/emancode-dev/cyberpunk-portfolio">cyberpunk-portfolio</a> (<a href="https://cyberpunk-portfolio-murex.vercel.app">Live ↗</a>) ·
+    <a href="https://github.com/emancode-dev/Grocery-Store-FreshNest">FreshNest</a> (<a href="https://grocery-store-fresh-nest.vercel.app">Live ↗</a>) ·
+    <a href="https://github.com/emancode-dev/Fluxxtoberfest-2k26">Fluxxtoberfest-2k26</a> ·
+    <a href="https://github.com/emancode-dev/zeppelin-student-builders-team-2026">Zeppeline &amp; NSCON</a>
+  </sub>
 </p>
 
 ---
