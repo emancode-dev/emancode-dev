@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="68" viewBox="0 0 1200 68" role="img" aria-label="SAFE-AI">
+  <defs>
+    <linearGradient id="metalFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3c4048"/>
+      <stop offset="16%" stop-color="#272a31"/>
+      <stop offset="68%" stop-color="#1a1c22"/>
+      <stop offset="100%" stop-color="#121418"/>
+    </linearGradient>
+    <linearGradient id="metalBorder" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8b919d"/>
+      <stop offset="40%" stop-color="#454a54"/>
+      <stop offset="100%" stop-color="#242830"/>
+    </linearGradient>
+    <linearGradient id="metalSheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="meshDots" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.7" fill="#ffffff" opacity="0.09"/>
+    </pattern>
+
+  </defs>
+  <rect x="2" y="2" width="1196" height="64" rx="8" fill="url(#metalFill)" stroke="url(#metalBorder)" stroke-width="1.5"/><rect x="3" y="3" width="1194" height="62" rx="7" fill="url(#meshDots)"/><rect x="4" y="3.5" width="1192" height="20.5" rx="6" fill="url(#metalSheen)"/>
+  <!-- Pixel corner accents -->
+  <rect x="6" y="6" width="5" height="5" fill="#34d399"/>
+  <rect x="1189" y="6" width="5" height="5" fill="#34d399" opacity="0.7"/>
+  <rect x="6" y="57" width="5" height="5" fill="#34d399" opacity="0.5"/>
+  <!-- Crystal pixel diamond bullet -->
+  <rect x="26" y="22" width="4" height="4" fill="#ffffff"/><rect x="22" y="26" width="4" height="4" fill="#34d399"/><rect x="26" y="26" width="4" height="4" fill="#ffffff"/><rect x="30" y="26" width="4" height="4" fill="#34d399"/><rect x="26" y="30" width="4" height="4" fill="#34d399"/>
+  <!-- Pixel-monospace title & tag -->
+  <text x="50" y="31" fill="#f8fafc" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="16" font-weight="900" letter-spacing="1">SAFE-AI</text>
+  <rect x="145" y="16" width="168" height="19" rx="4" fill="#34d399" fill-opacity="0.16" stroke="#34d399" stroke-width="1"/>
+  <text x="229.0" y="29" text-anchor="middle" fill="#34d399" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" letter-spacing="0.6">HACKATHON · LOCAL AI</text>
+  <!-- Pixel-monospace description -->
+  <text x="50" y="52" fill="#cbd5e1" font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" letter-spacing="0.3">Local-first AI privacy scanner detecting sensitive text &amp; code via Qwen2.5 + Ollama.</text>
+</svg>
