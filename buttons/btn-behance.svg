@@ -20,8 +20,8 @@
     </pattern>
 
     <linearGradient id="btnBg_2" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#08090d"/>
-      <stop offset="100%" stop-color="#07080b"/>
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#0d1117"/>
     </linearGradient>
   </defs>
   <rect width="240" height="88" fill="url(#btnBg_2)"/>
