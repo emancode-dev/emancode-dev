@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="136" height="44" viewBox="0 0 136 44" role="img" aria-label="Email">
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="88" viewBox="0 0 240 88" role="img" aria-label="Email">
   <defs>
     <linearGradient id="metalFill" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#3c4048"/>
@@ -19,9 +19,15 @@
       <circle cx="2" cy="2" r="0.7" fill="#ffffff" opacity="0.09"/>
     </pattern>
 
+    <linearGradient id="btnBg_0" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0b0811"/>
+      <stop offset="100%" stop-color="#09080f"/>
+    </linearGradient>
   </defs>
-  <rect x="1.5" y="1.5" width="133" height="41" rx="9" fill="url(#metalFill)" stroke="url(#metalBorder)" stroke-width="1.5"/>
-  <rect x="2.5" y="2.5" width="131" height="39" rx="8" fill="url(#meshDots)"/>
-  <rect x="3" y="2.5" width="130" height="15" rx="7" fill="url(#metalSheen)"/>
-  <text x="68.0" y="27" text-anchor="middle" fill="#f3f4f6" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14.5" font-weight="600" letter-spacing="0.2">✓  Email</text>
+  <rect width="240" height="88" fill="url(#btnBg_0)"/>
+  <text x="18" y="-16" fill="#d946ef" opacity="0.48" font-family="Consolas, monospace" font-size="9" font-weight="700"><tspan x="18" dy="10">1</tspan><tspan x="18" dy="10">0</tspan><tspan x="18" dy="10">1</tspan><animateTransform attributeName="transform" type="translate" from="0 0" to="0 120" dur="4.2s" begin="-0.0s" repeatCount="indefinite"/></text><text x="82" y="-16" fill="#d946ef" opacity="0.48" font-family="Consolas, monospace" font-size="9" font-weight="700"><tspan x="82" dy="10">1</tspan><tspan x="82" dy="10">0</tspan><tspan x="82" dy="10">1</tspan><animateTransform attributeName="transform" type="translate" from="0 0" to="0 120" dur="4.9s" begin="-0.9s" repeatCount="indefinite"/></text><text x="146" y="-16" fill="#d946ef" opacity="0.48" font-family="Consolas, monospace" font-size="9" font-weight="700"><tspan x="146" dy="10">1</tspan><tspan x="146" dy="10">0</tspan><tspan x="146" dy="10">1</tspan><animateTransform attributeName="transform" type="translate" from="0 0" to="0 120" dur="5.6s" begin="-1.8s" repeatCount="indefinite"/></text><text x="210" y="-16" fill="#d946ef" opacity="0.48" font-family="Consolas, monospace" font-size="9" font-weight="700"><tspan x="210" dy="10">1</tspan><tspan x="210" dy="10">0</tspan><tspan x="210" dy="10">1</tspan><animateTransform attributeName="transform" type="translate" from="0 0" to="0 120" dur="6.3s" begin="-2.7s" repeatCount="indefinite"/></text>
+  <rect x="27.0" y="22" width="186" height="44" rx="9" fill="url(#metalFill)" stroke="url(#metalBorder)" stroke-width="1.5"/>
+  <rect x="28.0" y="23" width="184" height="42" rx="8" fill="url(#meshDots)"/>
+  <rect x="29.0" y="23.5" width="182" height="15" rx="7" fill="url(#metalSheen)"/>
+  <text x="120.0" y="49" text-anchor="middle" fill="#f3f4f6" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="14.5" font-weight="600" letter-spacing="0.2">✓  Email</text>
 </svg>

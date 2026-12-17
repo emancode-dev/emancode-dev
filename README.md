@@ -1,17 +1,5 @@
 <p align="center">
-  <img alt="Eman Amir Niazi (@emancode-dev) — Unified GitHub Profile README" src="./readme-full.svg" width="100%" />
-</p>
-
-<p align="center">
-  <a href="mailto:emanamirniazi@gmail.com"><img src="./buttons/btn-email.svg" alt="Email Eman Amir Niazi" height="40" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/eman-amir-niazi-880083379"><img src="./buttons/btn-linkedin.svg" alt="LinkedIn" height="40" /></a>
-  &nbsp;
-  <a href="https://www.behance.net/Eman_Niazi"><img src="./buttons/btn-behance.svg" alt="Behance" height="40" /></a>
-  &nbsp;
-  <a href="https://www.holopin.io/@emancodedev#badges"><img src="./buttons/btn-holopin.svg" alt="Holopin Badges" height="40" /></a>
-  &nbsp;
-  <a href="https://github.com/emancode-dev"><img src="./buttons/btn-github.svg" alt="GitHub" height="40" /></a>
+  <img alt="Eman Amir Niazi (@emancode-dev) — Unified GitHub Profile README" src="./readme-full.svg" width="100%" /><a href="mailto:emanamirniazi@gmail.com"><img src="./buttons/btn-email.svg" alt="Email Eman Amir Niazi" width="20%" /></a><a href="https://www.linkedin.com/in/eman-amir-niazi-880083379"><img src="./buttons/btn-linkedin.svg" alt="LinkedIn" width="20%" /></a><a href="https://www.behance.net/Eman_Niazi"><img src="./buttons/btn-behance.svg" alt="Behance" width="20%" /></a><a href="https://www.holopin.io/@emancodedev#badges"><img src="./buttons/btn-holopin.svg" alt="Holopin Badges" width="20%" /></a><a href="https://github.com/emancode-dev"><img src="./buttons/btn-github.svg" alt="GitHub" width="20%" /></a>
 </p>
 
 <p align="center">
