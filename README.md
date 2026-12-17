@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/emancode-dev"><img alt="Eman Amir Niazi — Binary Avatar & Skills Hero" src="./hero.svg" width="100%" /></a>
+  <img alt="Eman Amir Niazi (@emancode-dev) — Unified GitHub Profile README" src="./readme-full.svg" width="100%" />
 </p>
 
 <p align="center">
@@ -12,10 +12,6 @@
   <a href="https://www.holopin.io/@emancodedev#badges"><img src="./buttons/btn-holopin.svg" alt="Holopin Badges" height="40" /></a>
   &nbsp;
   <a href="https://github.com/emancode-dev"><img src="./buttons/btn-github.svg" alt="GitHub" height="40" /></a>
-</p>
-
-<p align="center">
-  <img alt="Developer metrics" src="./stats-banner.svg" width="100%" /><img alt="Interactive Terminal & Glassified 3D Blue Orb" src="./terminal-globe.svg" width="100%" /><img alt="Glassified 3D Capsule Tech Stack Buttons" src="./skills-orbs.svg" width="100%" /><img alt="Alisa-style Cyber Typography Featured Projects Terminal" src="./projects-terminal.svg" width="100%" /><a href="https://www.holopin.io/@emancodedev#badges"><img src="./holopin-badges.svg" alt="Eman Amir Niazi's Original Holopin & Hacktoberfest Badges" width="100%" /></a><img src="./github-stats.svg" alt="Eman's Pixel GitHub Stats & Top Languages" width="100%" /><img src="./streak-fire.svg" alt="Pixel-Art Fire-Flow GitHub Streak Stats" width="100%" />
 </p>
 
 <p align="center">
@@ -32,24 +28,3 @@
     <a href="https://github.com/emancode-dev/zeppelin-student-builders-team-2026">Zeppeline &amp; NSCON</a>
   </sub>
 </p>
-
-<details>
-  <summary><code>&gt; cat about_me.md</code> — Click to expand bio, roles &amp; mission</summary>
-  <br />
-
-```yaml
-name: "Eman Amir Niazi"
-handle: "@emancode-dev"
-roles:
-  - "Technical Lead @ Zeppeline"
-  - "AI Intern Developer @ Web Dev Master"
-  - "UI/UX Designer & Full-Stack Web Developer"
-focus:
-  - "Designing futuristic, interactive UI/UX experiences (Figma, Behance, 3D CSS)"
-  - "Building full-stack JavaScript, TypeScript, PHP & MySQL applications"
-  - "Shipping local-first privacy AI tools (Ollama + Qwen2.5)"
-  - "Contributing to Open Source, NSCON & Hacktoberfest"
-reach_me: "emanamirniazi@gmail.com"
-```
-
-</details>
