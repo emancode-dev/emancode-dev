@@ -61,61 +61,17 @@ reach_me: "emanamirniazi@gmail.com"
 
 ### `> cat ./projects --featured`
 
-<p align="center">
-  <img alt="Featured Projects Terminal Table" src="./projects-terminal.svg" width="100%" />
-</p>
+> A curated list of my **Open-Source**, **Hackathon** (including **NSCON**, **Hacktoberfest**, and **Zeppeline** builds), **AI**, and **UI/UX** projects—with live deployments where available.
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/emancode-dev/Safe-Ai">
-        <img src="./projects/card-safe-ai.svg" alt="Safe-Ai — Local-first AI privacy scanner" width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/emancode-dev/NOIRE_ATELIER">
-        <img src="./projects/card-noire.svg" alt="NOIRE_ATELIER — Luxury fashion storefront" width="100%" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/emancode-dev/ECLIPSE-VOID">
-        <img src="./projects/card-eclipse.svg" alt="ECLIPSE-VOID — Pure-CSS 3D cosmic portal" width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/emancode-dev/TRON-ARES">
-        <img src="./projects/card-tron.svg" alt="TRON-ARES — Cinematic Vite landing page" width="100%" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/emancode-dev/cyberpunk-portfolio">
-        <img src="./projects/card-cyber.svg" alt="cyberpunk-portfolio — Interactive portfolio" width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/emancode-dev/Fluxxtoberfest-2k26">
-        <img src="./projects/card-oss.svg" alt="Fluxxtoberfest-2k26 & Zeppeline OSS" width="100%" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-<details>
-  <summary><code>&gt; open ./live_demos</code> — Direct Vercel live previews &amp; technical highlights</summary>
-  <br />
-
-- **NOIRE_ATELIER**: [Live Demo ↗](https://noire-atelier-three.vercel.app) · [Repository](https://github.com/emancode-dev/NOIRE_ATELIER) — Luxury fashion ecommerce storefront with editorial layouts.
-- **ECLIPSE-VOID**: [Live Demo ↗](https://eclipse-void.vercel.app) · [Repository](https://github.com/emancode-dev/ECLIPSE-VOID) — Pure-CSS 3D cosmic gaming portal with zero JavaScript.
-- **TRON-ARES**: [Live Demo ↗](https://tron-ares.vercel.app) · [Repository](https://github.com/emancode-dev/TRON-ARES) — Vite + vanilla JS cinematic neon grid landing page.
-- **cyberpunk-portfolio**: [Live Demo ↗](https://cyberpunk-portfolio-murex.vercel.app) · [Repository](https://github.com/emancode-dev/cyberpunk-portfolio) — Modular interactive cyberpunk developer portfolio.
-- **Safe-Ai**: [Repository](https://github.com/emancode-dev/Safe-Ai) — Local-first AI privacy scanner powered by `Qwen2.5-1.5B-Instruct` via Ollama.
-- **AI-Cyber-Tracker** &amp; **Zeppeline**: [AI-Cyber-Tracker](https://github.com/emancode-dev/AI-Cyber-Tracker) · [zeppelin-student-builders-team-2026](https://github.com/emancode-dev/zeppelin-student-builders-team-2026).
-
-</details>
+- [**Safe-Ai**](https://github.com/emancode-dev/Safe-Ai) — *Hackathon / Local AI Build*: Local-first AI privacy scanner that detects sensitive information in documents, logs, and code using `Qwen2.5-1.5B-Instruct` via Ollama with selective redaction.
+- [**AI-Cyber-Tracker**](https://github.com/emancode-dev/AI-Cyber-Tracker) — *Open-Source / AI Security*: Trust-focused cyber-tracking system featuring backend-only assessment writes, sanitized evidence provenance, scanner correlation, and finding lifecycle history.
+- [**NOIRE_ATELIER**](https://github.com/emancode-dev/NOIRE_ATELIER) · [Live Demo ↗](https://noire-atelier-three.vercel.app) — Luxury fashion ecommerce storefront featuring cinematic editorials, responsive product showcases, and high-fashion interactive UI.
+- [**ECLIPSE-VOID**](https://github.com/emancode-dev/ECLIPSE-VOID) · [Live Demo ↗](https://eclipse-void.vercel.app) — Pure-CSS cosmic gaming portal with 3D animations, neon glows, and scroll-triggered effects built with zero JavaScript.
+- [**TRON-ARES**](https://github.com/emancode-dev/TRON-ARES) · [Live Demo ↗](https://tron-ares.vercel.app) — Cinematic TRON: ARES-inspired landing page built with Vite, vanilla JavaScript, and glowing neon grid aesthetics.
+- [**cyberpunk-portfolio**](https://github.com/emancode-dev/cyberpunk-portfolio) · [Live Demo ↗](https://cyberpunk-portfolio-murex.vercel.app) — Modular cyberpunk-themed developer portfolio with interactive animations, responsive design, and production-ready structure.
+- [**Grocery-Store-FreshNest**](https://github.com/emancode-dev/Grocery-Store-FreshNest) · [Live Demo ↗](https://grocery-store-fresh-nest.vercel.app) — Full online grocery ecommerce platform with product listings, shopping cart, user accounts, login/registration, and order history.
+- [**Fluxxtoberfest-2k26**](https://github.com/emancode-dev/Fluxxtoberfest-2k26) &amp; [**Hacktoberfest-2025**](https://github.com/emancode-dev/Hacktoberfest-2025) · [Live Demo ↗](https://rakesh-dev-07.github.io/Hacktoberfest-2025/) — Open-source Hacktoberfest frontend contributions built with TypeScript, HTML, CSS, and JavaScript.
+- [**zeppelin-student-builders-team-2026**](https://github.com/emancode-dev/zeppelin-student-builders-team-2026) — *Open-Source &amp; Hackathon Leadership*: Student builders initiative, **NSCON** hackathon collaborations, and community engineering led with **Zeppeline**.
 
 ---
 
@@ -123,12 +79,12 @@ reach_me: "emanamirniazi@gmail.com"
 
 <p align="center">
   <a href="https://www.holopin.io/@emancodedev#badges">
-    <img src="https://holopin.me/emancodedev" alt="Eman Amir Niazi's Holopin & Hacktoberfest Badges" width="88%" />
+    <img src="./holopin-badges.svg" alt="Eman Amir Niazi's Original Holopin & Hacktoberfest Badges" width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <sub>Click the badge board to view verified <b>Hacktoberfest</b> &amp; open-source Holopin badges at <a href="https://www.holopin.io/@emancodedev#badges">holopin.io/@emancodedev</a>.</sub>
+  <sub>Click any badge to view verified <b>Hacktoberfest</b> &amp; open-source Holopin credentials at <a href="https://www.holopin.io/@emancodedev#badges">holopin.io/@emancodedev</a>.</sub>
 </p>
 
 ---
@@ -140,5 +96,5 @@ reach_me: "emanamirniazi@gmail.com"
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=emancode-dev&background=0d1117&border=242c3d&stroke=242c3d&ring=ff42c8&fire=38bdf8&currStreakNum=f8fafc&sideNums=f8fafc&currStreakLabel=ff42c8&sideLabels=a855f7&dates=94a3b8" alt="GitHub Streak Stats" />
+  <img src="./streak-fire.svg" alt="Pixel-Art Fire-Flow GitHub Streak Stats" width="100%" />
 </p>
