@@ -1,9 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 140 140" role="img" aria-labelledby="title">
-  <title id="title">Hacktoberfest Attendee badge</title>
-  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#202b3c"/><stop offset="1" stop-color="#10141c"/></linearGradient><linearGradient id="ring"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#34d399"/></linearGradient></defs>
-  <circle cx="70" cy="70" r="65" fill="url(#bg)" stroke="url(#ring)" stroke-width="5"/>
-  <path d="M70 22 106 37v28c0 25-16 42-36 54C50 107 34 90 34 65V37z" fill="#151d29" stroke="#5dd3f5" stroke-width="2"/>
-  <path d="M70 43v34m-17-17h34" fill="none" stroke="#5dd3f5" stroke-width="7" stroke-linecap="round"/>
-  <text x="70" y="93" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="11" font-weight="700">ATTENDEE</text>
-  <text x="70" y="107" text-anchor="middle" fill="#b9dce8" font-family="Arial,sans-serif" font-size="10">HACKTOBERFEST</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="150" viewBox="0 0 120 150" role="img" aria-labelledby="t d">
+<title id="t">Hacktoberfest Attendee DEV badge</title><desc id="d">Blue hexagonal Hacktoberfest attendee badge with a teal pixel emblem and verified check mark, based on the supplied screenshot.</desc>
+<rect width="120" height="150" fill="#f7f8f3"/>
+<path d="M60 10 101 34 98 83 60 105 22 83 19 34Z" fill="#253443" stroke="#1c2529" stroke-width="4"/>
+<path d="M60 15 96 36 93 79 60 99 27 79 24 36Z" fill="#81adda" stroke="#d6e1e2" stroke-width="3"/>
+<g fill="#e4b62a"><rect x="52" y="31" width="8" height="8"/><rect x="60" y="39" width="8" height="8"/><rect x="44" y="47" width="8" height="8"/><rect x="60" y="55" width="8" height="8"/><rect x="68" y="63" width="8" height="8"/><rect x="52" y="71" width="8" height="8"/></g>
+<g fill="#55765e"><rect x="60" y="31" width="8" height="8"/><rect x="52" y="39" width="8" height="8"/><rect x="60" y="47" width="8" height="8"/><rect x="52" y="55" width="8" height="8"/><rect x="60" y="63" width="8" height="8"/><rect x="44" y="63" width="8" height="8"/><rect x="60" y="71" width="8" height="8"/></g>
+<circle cx="92" cy="91" r="18" fill="#f7f8f3" stroke="#273c3a" stroke-width="3"/><circle cx="92" cy="91" r="13" fill="#4e7667"/><path d="m84 91 5 5 11-12" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60" y="130" text-anchor="middle" fill="#27302e" font-family="Arial,sans-serif" font-size="11" font-weight="700">Fest Attendee DEV</text>
 </svg>
