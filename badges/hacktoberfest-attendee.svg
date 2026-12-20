@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="110" viewBox="0 0 420 110" role="img" aria-labelledby="title desc">
+  <title id="title">Hacktoberfest Attendee</title>
+  <desc id="desc">Attendee certificate badge. Click to open the Hacktoberfest profile.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#252938"/><stop offset="1" stop-color="#0b0e15"/></linearGradient>
+    <linearGradient id="stripe" x2="1"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+  </defs>
+  <rect x="2" y="2" width="416" height="106" rx="16" fill="url(#bg)" stroke="#4b5265" stroke-width="2"/>
+  <rect x="15" y="15" width="7" height="80" rx="3.5" fill="url(#stripe)"/>
+  <text x="40" y="43" fill="#5dd3f5" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1.4">HACKTOBERFEST</text>
+  <text x="40" y="73" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="800">Attendee</text>
+  <text x="40" y="94" fill="#aab3c5" font-family="Segoe UI,Arial,sans-serif" font-size="12">Open certificate profile ↗</text>
+</svg>
