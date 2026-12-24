@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="398" viewBox="0 0 1200 398" role="img" aria-label="About Eman Amir Niazi Terminal">
+  <defs>
+    <linearGradient id="metalFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#353942"/>
+      <stop offset="16%" stop-color="#22252c"/>
+      <stop offset="70%" stop-color="#15171d"/>
+      <stop offset="100%" stop-color="#0e1014"/>
+    </linearGradient>
+    <linearGradient id="metalBorder" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c828f"/>
+      <stop offset="45%" stop-color="#3d424b"/>
+      <stop offset="100%" stop-color="#20242c"/>
+    </linearGradient>
+    <linearGradient id="metalSheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="meshDots" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.65" fill="#ffffff" opacity="0.08"/>
+    </pattern>
+
+    <radialGradient id="orbBlue" cx="62%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#c4ccff"/>
+      <stop offset="28%" stop-color="#6b7bff"/>
+      <stop offset="68%" stop-color="#1d24f5"/>
+      <stop offset="100%" stop-color="#0e1185"/>
+    </radialGradient>
+    <radialGradient id="orbShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2832ff" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#1d24f5" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassBowl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="55%" stop-color="#cbd5e1" stop-opacity="0.16"/>
+      <stop offset="88%" stop-color="#f8fafc" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="glassDome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0.08"/>
+    </linearGradient>
+    <filter id="glassGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="398" fill="#000000"/>
+  <rect x="44" y="12" width="1112" height="374" rx="14" fill="url(#metalFill)" stroke="url(#metalBorder)" stroke-width="1.4"/><rect x="45" y="13" width="1110" height="372" rx="13" fill="url(#meshDots)"/><rect x="46" y="13.5" width="1108" height="24.0" rx="12" fill="url(#metalSheen)"/>
+  <line x1="46" y1="48" x2="1154" y2="48" stroke="#363a42" stroke-width="1"/>
+  <circle cx="68" cy="30" r="5.5" fill="#ff5f56"/>
+  <circle cx="86" cy="30" r="5.5" fill="#ffbd2e"/>
+  <circle cx="104" cy="30" r="5.5" fill="#27c93f"/>
+  <text x="600" y="34" text-anchor="middle" fill="#9ca3af" font-family="'Cascadia Code', Consolas, monospace" font-size="12.5">eman@zeppelin-labs:~ — neofetch --glass-orb-3d</text>
+
+  <!-- LEFT: Animated Glassified 3D Blue Orb (looking back & forth + blinking + gentle float) -->
+  <g transform="translate(8, 12)">
+    <ellipse cx="210" cy="272" rx="74" ry="26" fill="url(#orbShadow)"/>
+    <path d="M 96,210 A 114,42 0 0,1 324,210" fill="none" stroke="#e2e8f0" stroke-width="1.8" opacity="0.72"/>
+    <path d="M 103,210 A 107,38 0 0,1 317,210" fill="none" stroke="#cbd5e1" stroke-width="1.2" opacity="0.5"/>
+
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="3.6s" repeatCount="indefinite"/>
+      <circle cx="210" cy="204" r="68" fill="url(#orbBlue)"/>
+      <ellipse cx="248" cy="172" rx="8" ry="15" transform="rotate(-32 248 172)" fill="#ffffff" opacity="0.88" filter="url(#glassGlow)"/>
+      <!-- Animated Eyes: Front -> Right -> Front -> Left -> Front + Blink -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 22,2; 22,2; 0,0; -22,2; -22,2; 0,0" keyTimes="0;0.18;0.34;0.5;0.68;0.84;1" dur="7.2s" repeatCount="indefinite"/>
+        <rect x="184" y="192" width="12" height="36" rx="6" fill="#f8fafc" filter="url(#glassGlow)">
+          <animate attributeName="height" values="36;36;4;36;36" keyTimes="0;0.46;0.49;0.52;1" dur="4.8s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="192;192;208;192;192" keyTimes="0;0.46;0.49;0.52;1" dur="4.8s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="224" y="192" width="12" height="36" rx="6" fill="#f8fafc" filter="url(#glassGlow)">
+          <animate attributeName="height" values="36;36;4;36;36" keyTimes="0;0.46;0.49;0.52;1" dur="4.8s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="192;192;208;192;192" keyTimes="0;0.46;0.49;0.52;1" dur="4.8s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+
+    <path d="M 96,210 A 114,114 0 0,0 324,210 A 114,42 0 0,1 96,210 Z" fill="url(#glassBowl)"/>
+    <path d="M 96,210 A 114,42 0 0,0 324,210" fill="none" stroke="#ffffff" stroke-width="2.2" opacity="0.9" filter="url(#glassGlow)"/>
+    <path d="M 103,210 A 107,37 0 0,0 317,210" fill="none" stroke="#e2e8f0" stroke-width="1.3" opacity="0.72"/>
+    <path d="M 109,210 A 101,33 0 0,0 311,210" fill="none" stroke="#cbd5e1" stroke-width="1" opacity="0.5"/>
+    <circle cx="210" cy="210" r="114" fill="url(#glassDome)" stroke="#f1f5f9" stroke-width="2.2" opacity="0.88" filter="url(#glassGlow)"/>
+    <path d="M 205,105 A 105,105 0 0,1 218,107" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.9" filter="url(#glassGlow)"/>
+    <path d="M 232,110 A 105,105 0 0,1 264,126" fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linecap="round" opacity="0.95" filter="url(#glassGlow)"/>
+    <path d="M 252,115 A 108,108 0 0,1 282,138" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" opacity="0.82"/>
+    <path d="M 284,148 A 104,104 0 0,1 301,178" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity="0.92" filter="url(#glassGlow)"/>
+  </g>
+
+  <!-- RIGHT: FULL About Section Restored -->
+  <g font-family="'Cascadia Code', Consolas, monospace" font-size="13.8">
+    <text x="410" y="92" fill="#ff42c8" font-weight="700">eman@zeppelin</text>
+    <text x="524" y="92" fill="#64748b">~</text>
+    <text x="542" y="92" fill="#38bdf8">$ cat about_me.json</text>
+    <line x1="410" y1="106" x2="1120" y2="106" stroke="#2d323b" stroke-width="1"/>
+
+    <text x="410" y="136" fill="#a855f7" font-weight="700">USER</text>
+    <text x="542" y="136" fill="#f8fafc">Eman Amir Niazi (emancode-dev)</text>
+
+    <text x="410" y="164" fill="#a855f7" font-weight="700">LEADERSHIP</text>
+    <text x="542" y="164" fill="#34d399">Technical Lead @ Zeppelin Labs (Hacktoberfest Host)</text>
+
+    <text x="410" y="192" fill="#a855f7" font-weight="700">AI_ROLE</text>
+    <text x="542" y="192" fill="#38bdf8">AI Intern Developer @ Web Dev Master</text>
+
+    <text x="410" y="220" fill="#a855f7" font-weight="700">BACKEND_DB</text>
+    <text x="542" y="220" fill="#f9a8d4">Supabase · MongoDB · MySQL · Node.js · PHP</text>
+
+    <text x="410" y="248" fill="#a855f7" font-weight="700">CLOUD_OPS</text>
+    <text x="542" y="248" fill="#e2e8f0">CI/CD Pipelines · Vercel · Netlify · Render · Vite</text>
+
+    <text x="410" y="276" fill="#a855f7" font-weight="700">DATA_AI</text>
+    <text x="542" y="276" fill="#e2e8f0">Kaggle Dataset Cleaning · Python · Ollama / Qwen2.5</text>
+
+    <text x="410" y="304" fill="#a855f7" font-weight="700">OPEN_SRC</text>
+    <text x="542" y="304" fill="#fbbf24">Hacktoberfest Organizer &amp; Contributor (@emancodedev)</text>
+
+    <text x="410" y="332" fill="#a855f7" font-weight="700">CONTACT</text>
+    <text x="542" y="332" fill="#cbd5e1">emanamirniazi@gmail.com  |  Pakistan</text>
+
+    <rect x="410" y="352" width="22" height="10" rx="2" fill="#ff42c8"/>
+    <rect x="438" y="352" width="22" height="10" rx="2" fill="#a855f7"/>
+    <rect x="466" y="352" width="22" height="10" rx="2" fill="#38bdf8"/>
+    <rect x="494" y="352" width="22" height="10" rx="2" fill="#6ee7b7"/>
+    <rect x="522" y="352" width="22" height="10" rx="2" fill="#fbbf24"/>
+    <rect x="550" y="352" width="22" height="10" rx="2" fill="#f472b6"/>
+  </g>
+</svg>
