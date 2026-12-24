@@ -51,12 +51,12 @@
   </defs>
 
   <rect width="1200" height="398" fill="#000000"/>
-  <rect x="44" y="12" width="1112" height="374" rx="14" fill="url(#metalFill)" stroke="url(#metalBorder)" stroke-width="1.4"/><rect x="45" y="13" width="1110" height="372" rx="13" fill="url(#meshDots)"/><rect x="46" y="13.5" width="1108" height="24.0" rx="12" fill="url(#metalSheen)"/>
-  <line x1="46" y1="48" x2="1154" y2="48" stroke="#363a42" stroke-width="1"/>
-  <circle cx="68" cy="30" r="5.5" fill="#ff5f56"/>
-  <circle cx="86" cy="30" r="5.5" fill="#ffbd2e"/>
-  <circle cx="104" cy="30" r="5.5" fill="#27c93f"/>
-  <text x="600" y="34" text-anchor="middle" fill="#9ca3af" font-family="'Cascadia Code', Consolas, monospace" font-size="12.5">eman@zeppelin-labs:~ — neofetch --glass-orb-3d</text>
+  <rect x="44" y="0" width="1112" height="386" rx="14" fill="url(#metalFill)" stroke="url(#metalBorder)" stroke-width="1.4"/><rect x="45" y="1" width="1110" height="384" rx="13" fill="url(#meshDots)"/><rect x="46" y="1.5" width="1108" height="24.0" rx="12" fill="url(#metalSheen)"/>
+  <line x1="46" y1="36" x2="1154" y2="36" stroke="#363a42" stroke-width="1"/>
+  <circle cx="68" cy="18" r="5.5" fill="#ff5f56"/>
+  <circle cx="86" cy="18" r="5.5" fill="#ffbd2e"/>
+  <circle cx="104" cy="18" r="5.5" fill="#27c93f"/>
+  <text x="600" y="22" text-anchor="middle" fill="#9ca3af" font-family="'Cascadia Code', Consolas, monospace" font-size="12.5">eman@zeppelin-labs:~ — neofetch --glass-orb-3d</text>
 
   <!-- LEFT: Animated Glassified 3D Blue Orb (looking back & forth + blinking + gentle float) -->
   <g transform="translate(8, 12)">
