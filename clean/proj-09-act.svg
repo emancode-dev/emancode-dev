@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="38" viewBox="0 0 192 38" role="img" aria-label="FLUXXION-STUDIO Repository">
+  <defs>
+    <linearGradient id="metalFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#353942"/>
+      <stop offset="16%" stop-color="#22252c"/>
+      <stop offset="70%" stop-color="#15171d"/>
+      <stop offset="100%" stop-color="#0e1014"/>
+    </linearGradient>
+    <linearGradient id="metalBorder" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c828f"/>
+      <stop offset="45%" stop-color="#3d424b"/>
+      <stop offset="100%" stop-color="#20242c"/>
+    </linearGradient>
+    <linearGradient id="metalSheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="meshDots" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.65" fill="#ffffff" opacity="0.08"/>
+    </pattern>
+</defs>
+  <rect width="192" height="38" fill="#000000"/>
+  <rect x="0" y="0" width="148" height="38" fill="url(#metalFill)"/>
+  <rect x="0" y="0" width="147" height="38" fill="url(#meshDots)"/>
+  <line x1="148" y1="0" x2="148" y2="38" stroke="#3d424b" stroke-width="1.4"/>
+  <line x1="0" y1="37" x2="124" y2="37" stroke="#262a33" stroke-width="0.8"/>
+  <rect x="26" y="8" width="96" height="22" rx="5" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-width="1"/>
+  <text x="74" y="23" text-anchor="middle" fill="#38bdf8" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="800">REPO ↗</text>
+</svg>

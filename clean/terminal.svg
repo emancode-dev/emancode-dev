@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="312" viewBox="0 0 1200 312" role="img" aria-label="About Eman Amir Niazi Terminal">
+  <defs>
+    <linearGradient id="metalFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#353942"/>
+      <stop offset="16%" stop-color="#22252c"/>
+      <stop offset="70%" stop-color="#15171d"/>
+      <stop offset="100%" stop-color="#0e1014"/>
+    </linearGradient>
+    <linearGradient id="metalBorder" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c828f"/>
+      <stop offset="45%" stop-color="#3d424b"/>
+      <stop offset="100%" stop-color="#20242c"/>
+    </linearGradient>
+    <linearGradient id="metalSheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="meshDots" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.65" fill="#ffffff" opacity="0.08"/>
+    </pattern>
+
+    <radialGradient id="orbBlue" cx="62%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#c4ccff"/>
+      <stop offset="28%" stop-color="#6b7bff"/>
+      <stop offset="68%" stop-color="#1d24f5"/>
+      <stop offset="100%" stop-color="#0e1185"/>
+    </radialGradient>
+    <radialGradient id="orbShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2832ff" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassBowl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="55%" stop-color="#cbd5e1" stop-opacity="0.16"/>
+      <stop offset="88%" stop-color="#f8fafc" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="glassDome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="312" fill="#000000"/>
+  <text x="112" y="76" fill="#9333ea" opacity="0.22" font-family="Consolas, monospace" font-size="9" font-weight="700">1</text><text x="305" y="173" fill="#4c1d95" opacity="0.22" font-family="Consolas, monospace" font-size="9" font-weight="700">0</text><text x="498" y="270" fill="#4c1d95" opacity="0.22" font-family="Consolas, monospace" font-size="9" font-weight="700">1</text><text x="691" y="79" fill="#9333ea" opacity="0.22" font-family="Consolas, monospace" font-size="9" font-weight="700">0</text><text x="884" y="176" fill="#4c1d95" opacity="0.22" font-family="Consolas, monospace" font-size="9" font-weight="700">1</text><text x="1077" y="273" fill="#4c1d95" opacity="0.22" font-family="Consolas, monospace" font-size="9" font-weight="700">0</text><text x="106" y="82" fill="#9333ea" opacity="0.22" font-family="Consolas, monospace" font-size="9" font-weight="700">1</text><text x="299" y="179" fill="#4c1d95" opacity="0.22" font-family="Consolas, monospace" font-size="9" font-weight="700">0</text><text x="492" y="276" fill="#4c1d95" opacity="0.22" font-family="Consolas, monospace" font-size="9" font-weight="700">1</text><text x="685" y="85" fill="#9333ea" opacity="0.22" font-family="Consolas, monospace" font-size="9" font-weight="700">0</text><text x="878" y="182" fill="#4c1d95" opacity="0.22" font-family="Consolas, monospace" font-size="9" font-weight="700">1</text><text x="1071" y="279" fill="#4c1d95" opacity="0.22" font-family="Consolas, monospace" font-size="9" font-weight="700">0</text><text x="100" y="88" fill="#9333ea" opacity="0.22" font-family="Consolas, monospace" font-size="9" font-weight="700">1</text><text x="293" y="185" fill="#4c1d95" opacity="0.22" font-family="Consolas, monospace" font-size="9" font-weight="700">0</text><text x="486" y="282" fill="#4c1d95" opacity="0.22" font-family="Consolas, monospace" font-size="9" font-weight="700">1</text><text x="679" y="91" fill="#9333ea" opacity="0.22" font-family="Consolas, monospace" font-size="9" font-weight="700">0</text><text x="872" y="188" fill="#4c1d95" opacity="0.22" font-family="Consolas, monospace" font-size="9" font-weight="700">1</text><text x="1065" y="285" fill="#4c1d95" opacity="0.22" font-family="Consolas, monospace" font-size="9" font-weight="700">0</text>
+
+  <rect x="44" y="12" width="1112" height="288" rx="14" fill="url(#metalFill)" stroke="url(#metalBorder)" stroke-width="1.4"/><rect x="45" y="13" width="1110" height="286" rx="13" fill="url(#meshDots)"/><rect x="46" y="13.5" width="1108" height="24.0" rx="12" fill="url(#metalSheen)"/>
+  <line x1="46" y1="48" x2="1154" y2="48" stroke="#363a42" stroke-width="1"/>
+  <circle cx="68" cy="30" r="5.5" fill="#ff5f56"/>
+  <circle cx="86" cy="30" r="5.5" fill="#ffbd2e"/>
+  <circle cx="104" cy="30" r="5.5" fill="#27c93f"/>
+  <text x="600" y="34" text-anchor="middle" fill="#9ca3af" font-family="'Cascadia Code', Consolas, monospace" font-size="12">eman@zeppelin-labs:~ — cat about.json</text>
+
+  <!-- Still Glassified 3D Blue Orb -->
+  <g transform="translate(0, -34)">
+    <ellipse cx="215" cy="264" rx="64" ry="20" fill="url(#orbShadow)"/>
+    <path d="M 119,206 A 96,35 0 0,1 311,206" fill="none" stroke="#e2e8f0" stroke-width="1.5" opacity="0.65"/>
+    <circle cx="215" cy="200" r="56" fill="url(#orbBlue)"/>
+    <ellipse cx="246" cy="174" rx="6.5" ry="12" transform="rotate(-32 246 174)" fill="#ffffff" opacity="0.86"/>
+    <rect x="193" y="188" width="10" height="30" rx="5" fill="#f8fafc"/>
+    <rect x="227" y="188" width="10" height="30" rx="5" fill="#f8fafc"/>
+    <path d="M 119,206 A 96,96 0 0,0 311,206 A 96,35 0 0,1 119,206 Z" fill="url(#glassBowl)"/>
+    <path d="M 119,206 A 96,35 0 0,0 311,206" fill="none" stroke="#ffffff" stroke-width="1.8" opacity="0.86"/>
+    <circle cx="215" cy="206" r="96" fill="url(#glassDome)" stroke="#f1f5f9" stroke-width="2" opacity="0.85"/>
+    <path d="M 212,118 A 88,88 0 0,1 224,120" fill="none" stroke="#ffffff" stroke-width="4.2" stroke-linecap="round" opacity="0.9"/>
+    <path d="M 236,123 A 88,88 0 0,1 264,137" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.92"/>
+    <path d="M 278,154 A 88,88 0 0,1 292,180" fill="none" stroke="#ffffff" stroke-width="4.6" stroke-linecap="round" opacity="0.88"/>
+  </g>
+
+  <!-- Concise Identity & Roles (no duplicate stack list) -->
+  <g font-family="'Cascadia Code', Consolas, monospace" font-size="13.5">
+    <text x="392" y="88" fill="#ff5cff" font-weight="700">eman@zeppelin</text>
+    <text x="504" y="88" fill="#64748b">~</text>
+    <text x="522" y="88" fill="#38bdf8">$ whoami</text>
+    <line x1="392" y1="100" x2="1120" y2="100" stroke="#2d323b" stroke-width="1"/>
+
+    <text x="392" y="132" fill="#a855f7" font-weight="700">ROLE</text>
+    <text x="530" y="132" fill="#34d399">Technical Lead @ Zeppelin Labs</text>
+
+    <text x="392" y="164" fill="#a855f7" font-weight="700">INTERNSHIP</text>
+    <text x="530" y="164" fill="#38bdf8">AI Intern Developer @ Web Dev Master</text>
+
+    <text x="392" y="196" fill="#a855f7" font-weight="700">COMMUNITY</text>
+    <text x="530" y="196" fill="#fbbf24">Hacktoberfest 2026 Host (Sahiwal) · Attendee (Rawalpindi)</text>
+
+    <text x="392" y="228" fill="#a855f7" font-weight="700">LOCATION</text>
+    <text x="530" y="228" fill="#e2e8f0">Pakistan (UTC+5)</text>
+
+    <text x="392" y="260" fill="#a855f7" font-weight="700">CONTACT</text>
+    <text x="530" y="260" fill="#cbd5e1">emanamirniazi@gmail.com</text>
+  </g>
+</svg>

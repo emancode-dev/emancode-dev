@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1200" viewBox="0 0 1000 1200" role="img" aria-labelledby="title description">
+  <title id="title">Eman Amir Niazi — Full Stack Developer</title>
+  <desc id="description">Original vector portrait of a hooded figure wearing neon magenta glasses, against a dark purple halo.</desc>
+  <defs>
+    <radialGradient id="halo" cx="50%" cy="42%" r="62%">
+      <stop offset="0" stop-color="#54204d"/>
+      <stop offset=".58" stop-color="#24152d"/>
+      <stop offset="1" stop-color="#10121b"/>
+    </radialGradient>
+    <linearGradient id="hood" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#17152a"/>
+      <stop offset=".48" stop-color="#080c18"/>
+      <stop offset="1" stop-color="#21142b"/>
+    </linearGradient>
+    <linearGradient id="jacket" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#16172b"/>
+      <stop offset=".5" stop-color="#080d19"/>
+      <stop offset="1" stop-color="#171326"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ff42c8"/>
+      <stop offset=".5" stop-color="#ed16a7"/>
+      <stop offset="1" stop-color="#812bce"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ff39d0"/>
+      <stop offset="1" stop-color="#bd16ad"/>
+    </linearGradient>
+    <filter id="pinkGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="portraitClip">
+      <circle cx="500" cy="570" r="445"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1000" height="1200" fill="#0d1117"/>
+  <path d="M8 18H992" stroke="#38404b" stroke-width="3"/>
+  <path d="M8 18H305" stroke="#ff8b79" stroke-width="6"/>
+
+  <circle cx="500" cy="570" r="448" fill="#0d1117" stroke="#353944" stroke-width="5"/>
+  <g clip-path="url(#portraitClip)">
+    <circle cx="500" cy="570" r="445" fill="url(#halo)"/>
+    <circle cx="500" cy="540" r="340" fill="#d624a8" opacity=".07"/>
+
+    <path d="M170 1005c15-132 40-245 99-316 40-48 94-69 155-83h152c61 14 115 35 155 83 59 71 84 184 99 316v90H170z" fill="url(#jacket)" stroke="#252137" stroke-width="5"/>
+    <path d="M319 666c-81 29-134 85-170 177l-67 162 95 39 123-156 87-111z" fill="url(#jacket)" stroke="#e329a7" stroke-width="5"/>
+    <path d="M681 666c81 29 134 85 170 177l67 162-95 39-123-156-87-111z" fill="url(#jacket)" stroke="#a72ac3" stroke-width="5"/>
+
+    <path d="M331 666c-40 48-84 98-105 177m-18 66 66-78m-49 124 90-103m412-186c40 48 84 98 105 177m18 66-66-78m49 124-90-103" fill="none" stroke="#393047" stroke-width="11" opacity=".75"/>
+    <path d="M377 650v355m246-355v355" fill="none" stroke="#40203c" stroke-width="4"/>
+    <path d="M492 662v343m16-343v343" fill="none" stroke="#5d294f" stroke-width="3" opacity=".7"/>
+
+    <path d="M306 649c-30-63-42-126-39-196 4-114 42-221 114-280 36-30 75-43 119-44 44 1 83 14 119 44 72 59 110 166 114 280 3 70-9 133-39 196-33 42-68 61-110 74H416c-42-13-77-32-110-74z" fill="url(#hood)" stroke="#ed2cab" stroke-width="7" filter="url(#pinkGlow)"/>
+    <path d="M336 627c-30-70-39-136-32-208 10-103 40-177 91-222 30-26 65-37 105-38 40 1 75 12 105 38 51 45 81 119 91 222 7 72-2 138-32 208-30 35-58 49-93 59H429c-35-10-63-24-93-59z" fill="#080b16" stroke="#73235f" stroke-width="5"/>
+    <path d="M363 419c5-89 29-154 69-192 20-19 42-29 68-31 26 2 48 12 68 31 40 38 64 103 69 192-3 89-24 160-60 210-22 31-48 49-77 56-29-7-55-25-77-56-36-50-57-121-60-210z" fill="#090d19"/>
+    <path d="M376 407c13-71 39-118 74-144m174 144c-13-71-39-118-74-144" fill="none" stroke="#c72a97" stroke-width="6" opacity=".85"/>
+    <path d="M354 574c-35-65-48-134-45-209m337 209c35-65 48-134 45-209" fill="none" stroke="#31203b" stroke-width="12"/>
+
+    <path d="M383 425c29-24 65-34 117-34s88 10 117 34l-12 72c-31 28-62 41-105 41s-74-13-105-41z" fill="#090915" stroke="#531640" stroke-width="5"/>
+    <path d="M365 432c37-25 79-32 135-25v59c-38 20-80 20-119 0zm270 0c-37-25-79-32-135-25v59c38 20 80 20 119 0z" fill="url(#lens)" stroke="#ff4bd4" stroke-width="5" filter="url(#pinkGlow)"/>
+    <path d="M483 437h34" stroke="#ff7be1" stroke-width="9" stroke-linecap="round"/>
+    <path d="M391 451c24-14 55-20 89-17m129 17c-24-14-55-20-89-17" fill="none" stroke="#ffb5ec" stroke-width="4" opacity=".6"/>
+
+    <path d="M399 535c21 19 54 28 101 28s80-9 101-28l-13 76-88 44-88-44z" fill="#0d111c" stroke="#20293a" stroke-width="5"/>
+    <path d="M420 583l20 12m-12 9 23 10m129-31-20 12m12 9-23 10m-49-57v69" fill="none" stroke="#1b2638" stroke-width="5" stroke-linecap="round"/>
+
+    <path d="M392 668c-22 16-33 45-27 72 5 25 27 43 47 59l48 35c22 16 42 13 54-3 12-17 4-34-12-47l-47-39 75 63c20 17 42 15 54-1 12-17 5-34-12-48l-69-58 76 48c22 14 42 8 51-9 9-18 0-34-19-47l-84-58c-35-24-91-30-135 33z" fill="#111525" stroke="#e52ca7" stroke-width="5"/>
+    <path d="M415 680c18-21 45-30 68-20l44 29c16 10 19 26 10 39-9 12-25 15-39 5l-41-25m56-15 58 38c17 11 20 27 10 40-9 12-25 14-40 4l-47-31m-58 47 43 31c16 12 18 28 8 40-10 12-26 13-41 2l-48-34" fill="none" stroke="#53304d" stroke-width="7" stroke-linecap="round"/>
+    <path d="M389 713l-24 32m72 4-23 29m198-71 22 22m-80 4 25 25" fill="none" stroke="#ff43bd" stroke-width="4" opacity=".85"/>
+
+    <path d="M375 813c44 36 83 67 125 82m125-82c-44 36-83 67-125 82" fill="none" stroke="#171e2e" stroke-width="9"/>
+    <path d="M500 796v210" stroke="#6b2858" stroke-width="3" stroke-dasharray="8 12"/>
+    <path d="M500 850l-9 10 9 10 9-10z" fill="#ed2cab"/>
+
+    <path d="M238 944c61-42 115-72 162-92m362 92c-61-42-115-72-162-92" fill="none" stroke="#242237" stroke-width="9"/>
+    <path d="M260 975c68-30 127-47 177-55m303 55c-68-30-127-47-177-55" fill="none" stroke="#a32987" stroke-width="4" opacity=".7"/>
+  </g>
+
+  <circle cx="500" cy="570" r="445" fill="none" stroke="#3b3e49" stroke-width="5"/>
+  <circle cx="884" cy="851" r="56" fill="#0d1117" stroke="#39404b" stroke-width="3"/>
+  <circle cx="884" cy="851" r="23" fill="none" stroke="#ff4bc8" stroke-width="4"/>
+  <circle cx="884" cy="851" r="12" fill="none" stroke="#55d6ff" stroke-width="4"/>
+  <circle cx="884" cy="851" r="4" fill="#ff8b79"/>
+  <path d="M884 813v14m0 48v14m-38-38h14m48 0h14" stroke="#7d8590" stroke-width="2"/>
+
+  <text x="58" y="1102" fill="#f0f3f6" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700">Eman Amir Niazi</text>
+  <text x="62" y="1147" fill="#a5adba" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="4">FULL STACK DEVELOPER  ·  WEB DESIGNER</text>
+</svg>
