@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="74" viewBox="0 0 1200 74" role="img" aria-label="Projects Header">
+  <rect width="1200" height="74" fill="#000000"/>
+  <g font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13">
+    <text x="58" y="34" fill="#ff5cff" font-weight="800">eman@zeppelin</text>
+    <text x="176" y="34" fill="#64748b">~</text>
+    <text x="194" y="34" fill="#38bdf8">$ ls ./projects --featured --hackathons --open-source</text>
+    <line x1="58" y1="54" x2="1142" y2="54" stroke="#22252c" stroke-width="1"/>
+  </g>
+</svg>

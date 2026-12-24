@@ -47,8 +47,9 @@
   <!-- Plain pitch-black #000000 background with rounded TOP outer corners -->
   <path d="M 18,0 H 1182 Q 1200,0 1200,18 V 606 H 0 V 18 Q 0,0 18,0 Z" fill="#000000"/>
 
-  <!-- Static Binary 0/1 Avatar (flush to bottom baseline of hero / top of About card) -->
+  <!-- Subtle Floating Binary 0/1 Avatar (flush to bottom baseline of hero / top of About card) -->
   <g class="bin" font-family="Consolas, 'Cascadia Code', 'Courier New', monospace" font-size="9.6" font-weight="700" xml:space="preserve">
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1" dur="5.2s" repeatCount="indefinite"/>
     <text x="-42" y="28.7" textLength="632" lengthAdjust="spacing">                                                     <tspan class="m2">01</tspan><tspan class="m1">1</tspan><tspan class="m2">1</tspan>                                                     </text>
     <text x="-42" y="36.9" textLength="632" lengthAdjust="spacing">                                                 <tspan class="m1">1111001001</tspan><tspan class="m2">11</tspan>                                                 </text>
     <text x="-42" y="45.1" textLength="632" lengthAdjust="spacing">                                               <tspan class="m1">11010000</tspan><tspan class="m2">1</tspan><tspan class="m1">111</tspan><tspan class="m2">1</tspan><tspan class="p1">1</tspan><tspan class="m1">1</tspan><tspan class="m2">000</tspan>                                             </text>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1032" height="34" viewBox="0 0 1032 34" role="img" aria-label="ECLIPSE-VOID">
+  <rect width="1032" height="34" fill="#000000"/>
+  <g font-family="'Cascadia Code', Consolas, 'Courier New', monospace">
+    <text x="58" y="22" fill="#38bdf8" font-size="12.5" font-weight="800">04</text>
+    <text x="96" y="22" fill="#f8fafc" font-size="12.5" font-weight="800">ECLIPSE-VOID</text>
+    <text x="278" y="22" fill="#94a3b8" font-size="11.6">— Pure-CSS 3D cosmic portal with scroll effects (zero JS).</text>
+  </g>
+</svg>
